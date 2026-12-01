@@ -65,6 +65,20 @@ Each investigation reflects real-world techniques across multiple domains, inclu
 ---
 
 ### 🧪 Lab Notes
+- [Burrow inventory and Clover Termux migration — November 3](./lab-notes/2026-11-03-burrow-clover-termux-journal.md)
+- [FatBoy Linux setup — November 5](./lab-notes/2026-11-05-fatboy-linux-setup.md)
+- [Operation VoidSkorp — November 13](./lab-notes/2026-11-13-operation-voidskorp.md)
+- [Jynx13 DragonOS R2.2 migration — November 19](./lab-notes/2026-11-19-jynx13-dragonos-r2.2-migration.md)
+- [Operation Looking Glass BLE journal — November 21](./lab-notes/2026-11-21-operation-looking-glass-ble-journal.md)
+- [Jynx13 APRS setup — November 22](./lab-notes/2026-11-22-jynx13-aprs-setup.md)
+- [FR3Q Day 01 — November 25](./lab-notes/2026-11-25-fr3q-day-01-lab-journal.md)
+- [TWIGGY 2.0 — November 26](./lab-notes/2026-11-26-twiggy-2-lab-journal.md)
+- [FR3Q First Contact addendum — November 27](./lab-notes/2026-11-27-fr3q-first-contact-addendum.md)
+- [Dell Discovery — November 29–30](./lab-notes/2026-11-29-dell-discovery-report.md)
+- [OpenSet-LLM K1t3 journal — November 29](./lab-notes/2026-11-29-openset-llm-k1t3-journal.md)
+
+The reports are ordered by start date. Network/device/account identifiers and private links have been redacted; personal names, nicknames, and personal narrative are retained.
+
 - [Kazm Convo — Memory & Temps](./lab-notes/report_2026-06-09_kazm-convo-memory-temps.md)
 - [Kazm + JBird Full Conversation](./lab-notes/report_2026-06-10_Kazm-JBird-full-convo.md)
 - [Evan Practice Analysis](./lab-notes/report_2026-06-13_evan-prac-analysis.md)
